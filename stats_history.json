@@ -155,6 +155,19 @@
         "hosts": 436484
       },
       "updated": "2026-11-30T00:00:57.335891"
+    },
+    {
+      "month": "2026-12",
+      "stats": {
+        "blacklist": 440194,
+        "blacklist_specific": 499851,
+        "drop": 2305,
+        "whitelist": 350,
+        "whitelist_specific": 212,
+        "pass": 25466,
+        "hosts": 440183
+      },
+      "updated": "2026-12-01T08:20:58.996235"
     }
   ]
 }
