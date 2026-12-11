@@ -1,5 +1,5 @@
-# Last updated: 2026-12-10 06:29:28 UTC
-# Total entries: 2338
+# Last updated: 2026-12-11 08:17:08 UTC
+# Total entries: 2339
 # Format: <entry> # <source>
 #
 1.10.16.0/20 # Spamhaus DROP
@@ -959,6 +959,7 @@
 120.130.128.0/18 # Spamhaus DROP
 120.233.59.0/24 # Spamhaus DROP
 121.14.35.0/24 # Spamhaus DROP
+121.127.224.0/19 # Spamhaus DROP
 121.127.233.0/24 # Spamhaus DROP
 121.234.236.0/24 # Spamhaus DROP
 122.0.196.0/22 # Spamhaus DROP
