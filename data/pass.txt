@@ -1,5 +1,5 @@
-# Last updated: 2026-12-11 08:17:10 UTC
-# Total entries: 25579
+# Last updated: 2026-12-12 08:31:10 UTC
+# Total entries: 25580
 # Format: <entry> # <source>
 #
 1.178.1.0/24 # AWS IPs
@@ -3311,6 +3311,7 @@
 16.27.108.0/22 # AWS IPs
 16.27.196.0/23 # AWS IPs
 16.27.198.0/23 # AWS IPs
+16.27.202.0/23 # AWS IPs
 16.28.0.0/16 # AWS IPs
 16.29.0.0/16 # AWS IPs
 16.30.0.0/16 # AWS IPs
