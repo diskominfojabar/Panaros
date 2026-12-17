@@ -1,5 +1,5 @@
-# Last updated: 2026-12-16 07:49:56 UTC
-# Total entries: 26050
+# Last updated: 2026-12-16 23:17:36 UTC
+# Total entries: 26051
 # Format: <entry> # <source>
 #
 1.178.1.0/24 # AWS IPs
@@ -25535,6 +25535,7 @@
 2a05:d022:1c::/48 # AWS IPs
 2a05:d024::/36 # AWS IPs
 2a05:d024:18::/48 # AWS IPs
+2a05:d024:1000::/36 # AWS IPs
 2a05:d024:8000::/36 # AWS IPs
 2a05:d025::/36 # AWS IPs
 2a05:d025:451:7d00::/56 # AWS IPs
