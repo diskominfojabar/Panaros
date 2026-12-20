@@ -1,5 +1,5 @@
-# Last updated: 2026-12-19 19:59:52 UTC
-# Total entries: 26069
+# Last updated: 2026-12-20 20:22:38 UTC
+# Total entries: 26070
 # Format: <entry> # <source>
 #
 1.178.1.0/24 # AWS IPs
@@ -8799,6 +8799,7 @@
 43.210.12.0/23 # AWS IPs
 43.210.244.128/25 # AWS IPs
 43.211.44.0/22 # AWS IPs
+43.211.168.0/23 # AWS IPs
 43.212.0.0/15 # AWS IPs
 43.212.16.0/24 # AWS IPs
 43.212.62.0/23 # AWS IPs
