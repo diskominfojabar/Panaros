@@ -159,15 +159,15 @@
     {
       "month": "2026-12",
       "stats": {
-        "blacklist": 454108,
-        "blacklist_specific": 525315,
+        "blacklist": 454456,
+        "blacklist_specific": 523985,
         "drop": 2361,
         "whitelist": 350,
-        "whitelist_specific": 231,
-        "pass": 26070,
-        "hosts": 454097
+        "whitelist_specific": 225,
+        "pass": 26071,
+        "hosts": 454445
       },
-      "updated": "2026-12-22T00:25:46.554853"
+      "updated": "2026-12-22T22:57:48.932951"
     }
   ]
 }
