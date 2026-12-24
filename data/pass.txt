@@ -1,5 +1,5 @@
-# Last updated: 2026-12-23 21:44:49 UTC
-# Total entries: 26071
+# Last updated: 2026-12-24 21:45:22 UTC
+# Total entries: 26074
 # Format: <entry> # <source>
 #
 1.178.1.0/24 # AWS IPs
@@ -5719,6 +5719,7 @@
 32.203.32.0/23 # AWS IPs
 32.203.36.0/23 # AWS IPs
 32.203.38.0/23 # AWS IPs
+32.203.40.0/23 # AWS IPs
 32.232.0.0/16 # AWS IPs
 32.236.0.0/15 # AWS IPs
 32.236.146.128/25 # AWS IPs
@@ -15227,6 +15228,8 @@
 103.13.188.0/24 # AWS IPs
 103.13.189.0/24 # AWS IPs
 103.14.4.0/23 # AWS IPs
+103.14.4.0/24 # AWS IPs
+103.14.5.0/24 # AWS IPs
 103.21.244.0/22 # Cloudflare IPs
 103.22.200.0/22 # Cloudflare IPs
 103.31.4.0/22 # Cloudflare IPs
