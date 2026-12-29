@@ -1,5 +1,5 @@
-# Last updated: 2026-12-29 00:49:56 UTC
-# Total entries: 26081
+# Last updated: 2026-12-29 22:32:17 UTC
+# Total entries: 26082
 # Format: <entry> # <source>
 #
 1.178.1.0/24 # AWS IPs
@@ -25138,6 +25138,7 @@
 2606:8140:200::/40 # AWS IPs
 2606:8140:400::/40 # AWS IPs
 2606:8140:500::/40 # AWS IPs
+2606:8140:600::/40 # AWS IPs
 2606:8140:900::/40 # AWS IPs
 2620:107:3000::/48 # AWS IPs
 2620:107:3001::/48 # AWS IPs
