@@ -1,5 +1,5 @@
-# Last updated: 2026-12-30 23:59:26 UTC
-# Total entries: 26095
+# Last updated: 2026-12-31 22:26:24 UTC
+# Total entries: 26097
 # Format: <entry> # <source>
 #
 1.178.1.0/24 # AWS IPs
@@ -14409,6 +14409,8 @@
 69.107.13.200/29 # AWS IPs
 69.107.13.208/29 # AWS IPs
 69.107.13.216/29 # AWS IPs
+69.107.13.224/29 # AWS IPs
+69.107.13.232/29 # AWS IPs
 69.230.192.0/18 # AWS IPs
 69.230.219.0/24 # AWS IPs
 69.230.226.0/24 # AWS IPs
